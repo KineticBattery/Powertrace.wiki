@@ -1,0 +1,86 @@
+<b>Step 1) </b> 
+
+Download Instant Contiki
+
+https://sourceforge.net/projects/contiki/files/Instant%20Contiki/
+
+To Watch a short video about this step, open the following link as a new tab:
+https://vimeo.com/215535613
+
+<b>Step 2) </b> 
+
+Download or clone our git hub project 
+
+To Watch a short video about this step, open the following link as a new tab:
+https://vimeo.com/215535637
+
+
+<b>Step 3) </b> 
+
+Run the downloaded Instant Contiki Virtual Machine</b>
+
+To Watch a short video about this step, open the following link as a new tab:
+https://vimeo.com/215535582
+
+<b>Step 4) </b> 
+
+Replace the apps/powertrace files in the original Contiki by the ones provided in our git hub project
+
+To Watch a short video about this step, open the following link as a new tab:
+https://vimeo.com/215535658
+
+<b>Step 5) </b> 
+
+To run an example, replace the examples/er-rest-example files in the original Contiki by the ones provided in our git hub project
+
+
+If you want to use the our powertrace in other application code, you just have to add the following include: 
+
+
+```
+#include "powertrace.h"
+```
+
+
+Then, call the following powertrace function inside the PROCESS_BEGIN() code:
+
+
+```
+PROCESS_BEGIN();
+...
+
+powertrace_start(CLOCK_SECOND * seconds, seconds, fixed_perc_energy, variation);
+...
+
+PROCESS_PAUSE();
+```
+
+In the Makefile you have to add:
+
+```
+TARGET_LIBFILES += -lm
+```
+
+and also add in the Makefile:
+
+```
+APPS += powertrace
+```
+
+<b>Step 6) </b>
+
+Run Cooja simulation
+
+To Watch a short video about this step, open the following link as a new tab:
+https://vimeo.com/215535590
+
+*If you have problems with MSPSIM running Cooja the first time, download the MSPSIM folder from Contiki's Git Hub and paste the files in Contiki/tools/MSPSIM*
+
+### Default Settings:
+The default capacity is 1000000 microAh or 1000 mAh.
+
+The default node is Wismote, but it can also be easily changed.
+
+I will make a tutorial showing how to change the battery and the node settings.
+
+Any more questions, please contact me.
