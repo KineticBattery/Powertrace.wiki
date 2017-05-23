@@ -8,4 +8,6 @@ The available-charge well supplies electrons to the output load, while the bound
 Equation 1 shows how to compute the amount of charge on the available and bound wells, which are denoted by y1 and y2, respectively.
 
 
+![](https://github.com/KineticBattery/Powertrace/blob/master/figures/kibam_eq.png)
+
 In this equation, k′ is defined as k′ = k/c(1 − c), y1,0 and y2,0 are the amount of available and bound charges, respectively, at t = 0. In addition, the variable y0 is the total charge at time t = 0, given by y0 = y1,0 + y2,0.
