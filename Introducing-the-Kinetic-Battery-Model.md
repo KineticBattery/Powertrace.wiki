@@ -1,4 +1,4 @@
-A widely accepted solution to estimate the State-of-Charge (SoC) of a battery is the Kinetic Battery Model (KiBaM) [15]. This model considers the battery has two wells of charges. One is the available-charge well and the other is the bound-charge well, as can be seen on Figure.
+A widely accepted solution to estimate the State-of-Charge (SoC) of a battery is the Kinetic Battery Model (KiBaM). This model considers the battery has two wells of charges. One is the available-charge well and the other is the bound-charge well, as can be seen on Figure.
 
 ![](https://github.com/KineticBattery/Powertrace/blob/master/figures/kibam-eps-converted-to-1.png)
 
