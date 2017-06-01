@@ -1,10 +1,10 @@
-Default Settings:
+### Default Settings:
 
 The default capacity is 1000000 microAh or 1000 mAh.
 
 The default node is Wismote, but it can also be easily changed.
 
-Changing Electrical Current to Run PowertraceK in other Hardware Platform (Skymote, TelosB, ...)
+### Changing Electrical Current to Run PowertraceK in other Hardware Platform (Skymote, TelosB, ...)
 
 Someone can ask: "How can I change the default node?"
 
@@ -16,7 +16,7 @@ If you want to use PowertraceK in other node type you have to edit the following
 struct energy_states i_energyStt = {0.001200*1000000, 0.000090*1000000, 0.0336*1000000, 0.0185*1000000};
 The values I provide here is compatible with Wismote.
 
-Changing the Settings of the Battery:
+### Changing the Settings of the Battery:
 
 To run the PowertraceK, please follow the "Get Started" steps. These steps will show that you have to insert in your application code (among other things) the following lines:
 
